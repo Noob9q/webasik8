@@ -1,0 +1,222 @@
+    <!DOCTYPE html>
+    <html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>QJ League | Главная</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+                <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+                <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+    <div id="progress-bar"></div>
+    <header class="header-section">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <img src="images/qj-logo.png" alt="QJ League Logo">
+            </a>
+            <nav class="main-nav">
+                <a href="index.html">Главная</a>
+                <a href="about.html">О лиге</a>
+                <a href="statistics.html">Статистика</a>
+                <a href="news.html">Новости</a>
+                <a href="gallery.html">Медиа</a>
+                 <a href="contact.html">Контакты</a>
+                <a href="faq.html">FAQ</a>
+            </nav>
+            <div class="language-selector">
+                <a href="#" class="lang-active">Қазақша</a>
+                <a href="#">Русский</a>
+                <button id="theme-toggle" class="btn btn-sm btn-outline-secondary ms-3">
+                🌙 Ночной режим
+                  </button>
+            </div>
+        </header>
+
+        <!-- Используем контейнер Bootstrap для основного контента -->
+        <main class="container my-5">
+            <div class="text-center mb-5">
+                        <h1 id="greeting-message" class="display-4 fw-bold text-primary"></h1>
+                    </div>
+            <!-- Адаптивная сетка: на десктопе 2 колонки, на мобильных 1 -->
+            <div class="row g-4">
+
+                <!-- Левая колонка (4 из 12 на десктопе) -->
+                <div class="col-lg-4">
+                    <!-- Турнирная таблица в карточке Bootstrap -->
+                    <div class="card shadow-sm mb-4">
+                        <div class="card-body">
+                            <h5 class="card-title text-center">Freedom QJ League</h5>
+                            <table class="table table-striped table-hover">
+                                <thead>
+                                    <tr>
+                                        <th>№</th>
+                                        <th>Команда</th>
+                                        <th>И</th>
+                                        <th>О</th>
+                                        <th>РМ</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>1</td>
+                                        <td class="team-name"><img src="images/kairat-logo.png" alt="Логотип Кайрат" class="team-logo">Кайрат</td>
+                                        <td>18</td>
+                                        <td>69</td>
+                                        <td>+50</td>
+                                    </tr>
+                                    <tr>
+                                        <td>2</td>
+                                        <td class="team-name"><img src="images/shakhter-logo.png" alt="Логотип Шахтёр" class="team-logo">Шахтёр</td>
+                                        <td>18</td>
+                                        <td>33</td>
+                                        <td>+17</td>
+                                    </tr>
+                                    <tr>
+                                        <td>3</td>
+                                        <td class="team-name"><img src="images/zhas-kyran-logo.png" alt="Логотип Жас Кыран" class="team-logo">Жас Кыран</td>
+                                        <td>18</td>
+                                        <td>33</td>
+                                        <td>+12</td>
+                                    </tr>
+                                    <tr>
+                                        <td>4</td>
+                                        <td class="team-name"><img src="images/astana-logo.png" alt="Логотип Астана" class="team-logo">Астана</td>
+                                        <td>18</td>
+                                        <td>30</td>
+                                        <td>+16</td>
+                                    </tr>
+                                    <tr>
+                                        <td>5</td>
+                                        <td class="team-name"><img src="images/irtysh-logo.png" alt="Логотип Иртыш" class="team-logo">Иртыш</td>
+                                        <td>18</td>
+                                        <td>29</td>
+                                        <td>+7</td>
+                                    </tr>
+                                    <tr>
+                                        <td>6</td>
+                                        <td class="team-name"><img src="images/ordabasy-logo.png" alt="Логотип Ордабасы" class="team-logo">Ордабасы</td>
+                                        <td>18</td>
+                                        <td>28</td>
+                                        <td>+1</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Блок лучших бомбардиров в карточке Bootstrap -->
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title text-center">Лучшие бомбардиры</h5>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item d-flex align-items-center">
+                                    <img src="images/player-d.jpg" alt="Фото Даулета Орынбасара" class="player-photo">
+                                    <img src="images/kairat-logo.png" alt="Логотип Кайрат" class="player-team-logo">
+                                    Даулет Орынбасар (Кайрат) - 17 голов
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <img src="images/kairat-logo.png" alt="Логотип Кайрат" class="player-team-logo">
+                                    Абылай Толеухан (Кайрат) - 15 голов
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <img src="images/shakhter-logo.png" alt="Логотип Шахтер" class="player-team-logo">
+                                    Глеб Макридов (Шахтер) - 15 голов
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <img src="images/astana-logo.png" alt="Логотип Астана" class="player-team-logo">
+                                    Ален Пак (Астана) - 11 голов
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <img src="images/irtysh-logo.png" alt="Логотип Иртыш" class="player-team-logo">
+                                    Руслан Рахметов (Иртыш) - 11 голов
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Правая колонка (8 из 12 на десктопе) -->
+                <div class="col-lg-8">
+                    <!-- Главная новость в карточке Bootstrap -->
+                    <div class="card shadow-lg mb-4">
+                        <img src="images/team-photo.jpg" class="card-img-top" alt="Футболисты команды Кайрат">
+                        <div class="card-body">
+                            <h1 class="card-title h2">«Кайрат» – досрочный чемпион<br>Freedom QJ League!</h1>
+                            <p class="card-text"><small class="text-muted">20 сентября 2025</small></p>
+                        </div>
+                    </div>
+                    
+                    <!-- Другие новости -->
+                    <h3 class="mb-3">Другие новости</h3>
+                    <div class="row row-cols-1 row-cols-md-2 g-3">
+                        <div class="col">
+                            <div class="card h-100 shadow-sm">
+                                <img src="images/news1.jpg" class="card-img-top" alt="Новости 1">
+                                <div class="card-body">
+                                    <p class="card-text">Талгат Батыршаев: Мы стараемся прививать в детях любовь к футболу.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 shadow-sm">
+                                <img src="images/news2.jpg" class="card-img-top" alt="Новости 2">
+                                <div class="card-body">
+                                    <p class="card-text">В финальной четверке: что нужно знать перед 14-м туром Freedom QJ League W</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 shadow-sm">
+                                <img src="images/news3.jpg" class="card-img-top" alt="Новости 3">
+                                <div class="card-body">
+                                    <p class="card-text">Freedom QJ League окажет финансовую поддержку «Ордабасы» для участия в Юношеской лиге УЕФА</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <section class="text-center my-5 container">
+            <h2 class="mb-4">Будьте в курсе всех новостей!</h2>
+            <button id="open-popup-btn" class="btn btn-primary btn-lg">Подписаться на рассылку</button>
+        </section>
+        </main>
+        
+        <div id="popup-container" class="popup-container">
+            <div class="popup-content">
+                <span class="close-btn">&times;</span>
+                <h2>Подписка на новости QJ League</h2>
+                <form id="subscription-form">
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Ваше имя:</label>
+                        <input type="text" class="form-control" id="name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email:</label>
+                        <input type="email" class="form-control" id="email" required>
+                    </div>
+                    <button type="submit" class="btn btn-success w-100">Подписаться</button>
+                </form>
+            </div>
+        </div>
+
+    <footer class="footer-section">
+        <div class="text-center container"> <p id="current-datetime" class="mb-1"></p> 
+            <p class="mb-1">Студенты: Zhumadulla Nurbolat, Azamat Oralkhan</p>
+            <p class="mb-0">© 2025 QJ League | Все права защищены</p>
+        </div>
+    </footer>
+        
+        <!-- Подключение Bootstrap JS -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+ <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+        <script src="js/index_scripts.js"></script>
+        <script src="js/date_time.js"></script>
+        <script src="js/popup.js"></script>
+        <script src="js/theme.js"></script>
+        <script src="js/jquery_script.js"></script>
+        </body>
+    </html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QJ League | Новости</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+<div id="progress-bar"></div>
+<header class="header-section">
+    <div class="header-container">
+        <a href="index.html" class="logo">
+            <img src="images/qj-logo.png" alt="QJ League Logo">
+        </a>
+        <nav class="main-nav">
+            <a href="index.html">Главная</a>
+            <a href="about.html">О лиге</a>
+            <a href="statistics.html">Статистика</a>
+            <a href="news.html">Новости</a>
+            <a href="gallery.html">Медиа</a>
+            <a href="contact.html">Контакты</a>
+            <a href="faq.html">FAQ</a>
+        </nav>
+        <div class="language-selector">
+            <a href="#" class="lang-active">Қазақша</a>
+            <a href="#">Русский</a>
+            <button id="theme-toggle" class="btn btn-sm btn-outline-secondary ms-3">
+            🌙 Ночной режим
+            </button>
+        </div>
+</header>
+
+<main class="container my-5 news-page-content">
+    
+    <div class="mb-4">
+        <h1 class="page-title">Новости</h1>
+    </div>
+
+    <div class="news-grid-3x3"> 
+        
+        <article class="news-card small-card">
+            <img src="images/kirill_keker.jpg" alt="Кирилл Кекер" class="card-image"/>
+            <div class="card-body">
+                <h3>Кирилл Кекер – лучший руководитель Freedom QJ League 2025!</h3>
+                <p>Отмечен за выдающееся руководство в сезоне QJ League.</p>
+                <span class="date">2 ноября 2025</span>
+            </div>
+        </article>
+
+        <article class="news-card small-card">
+            <img src="images/team_of_the_year.jpg" alt="Team of the Year" class="card-image"/>
+            <div class="card-body">
+                <h3>QJL Awards: Team of the Year</h3>
+                <p>Представляем символическую сборную прошедшего сезона Freedom QJ League.</p>
+                <span class="date">2 ноября 2025</span>
+            </div>
+        </article>
+        
+        <article class="news-card small-card">
+            <img src="images/gleb_makridov.jpg" alt="Глеб Макридов" class="card-image"/>
+            <div class="card-body">
+                <h3>Глеб Макридов – Changan MVP of the Season Freedom QJ League 2025!</h3>
+                <p>Оглашено имя обладателя премии Бахтияра Зайнутдинова.</p>
+                <span class="date">2 ноября 2025</span>
+            </div>
+        </article>
+
+        <article class="news-card small-card">
+            <img src="images/azhekan_kalikulov.jpg" alt="Ажекан Каликулов" class="card-image"/>
+            <div class="card-body">
+                <h3>Ажекан Каликулов – лучший защитник Freedom QJ League 2025!</h3>
+                <p>Обладатель премии Евгения Ярошенко.</p>
+                <span class="date">2 ноября 2025</span>
+            </div>
+        </article>
+        
+        <article class="news-card small-card">
+            <img src="images/taraz_marketing.jpg" alt="ФК Тараз" class="card-image"/>
+            <div class="card-body">
+                <h3>«Тараз» – лучший маркетинг Freedom QJ League 2025!</h3>
+                <p>Обладатель премии Сейильды Байшакова.</p>
+                <span class="date">2 ноября 2025</span>
+            </div>
+        </article>
+
+        <article class="news-card small-card">
+            <img src="images/alisher_artikov.jpg" alt="Алишер Артиков" class="card-image"/>
+            <div class="card-body">
+                <h3>Алишер Артиков – лучший доктор Freedom QJ League 2025!</h3>
+                <p>Обладатель премии, вручаемой лучшему доктору сезона.</p>
+                <span class="date">1 ноября 2025</span>
+            </div>
+        </article>
+
+        <article class="news-card small-card">
+            <img src="images/dana_kulmanova.jpg" alt="Дана Кульманова" class="card-image"/>
+            <div class="card-body">
+                <h3>Дана Кульманова – лучший психолог Freedom QJ League 2025!</h3>
+                <p>Обладатель премии, вручаемой лучшему психологу сезона.</p>
+                <span class="date">1 ноября 2025</span>
+            </div>
+        </article>
+        
+        <article class="news-card small-card">
+            <img src="images/madiyar_toleubek.jpg" alt="Мадияр Толеубек" class="card-image"/>
+            <div class="card-body">
+                <h3>Мадияр Толеубек – лучший вратарь Freedom QJ League 2025!</h3>
+                <p>Отмечен за выдающуюся игру в сезоне.</p>
+                <span class="date">1 ноября 2025</span>
+            </div>
+        </article>
+
+        <article class="news-card small-card">
+            <img src="images/mahmudjan_sungatullin.jpg" alt="Махмуджан Сунгатуллин" class="card-image"/>
+            <div class="card-body">
+                <h3>Махмуджан Сунгатуллин – автор лучшего сейва Freedom QJ League 2025!</h3>
+                <p>Обладатель премии Игоря Шацкого.</p>
+                <span class="date">1 ноября 2025</span>
+            </div>
+        </article>
+
+    </div>
+</main>
+<footer class="footer-section">
+    <div class="text-center container"> <p id="current-datetime" class="mb-1"></p> 
+        <p class="mb-1">Студенты: Zhumadulla Nurbolat, Azamat Oralkhan</p>
+        <p class="mb-0">© 2025 QJ League | Все права защищены</p>
+    </div>
+</footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="js/index_scripts.js"></script>
+    <script src="js/date_time.js"></script>
+    <script src="js/popup.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/jquery_script.js"></script>
+    </body>
+</html>

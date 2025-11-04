@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QJ League | Статистика</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+<div id="progress-bar"></div>
+<header class="header-section">
+    <div class="header-container">
+        <a href="index.html" class="logo">
+            <img src="images/qj-logo.png" alt="QJ League Logo">
+        </a>
+        <nav class="main-nav">
+            <a href="index.html">Главная</a>
+            <a href="about.html">О лиге</a>
+            <a href="statistics.html">Статистика</a>
+            <a href="news.html">Новости</a>
+            <a href="gallery.html">Медиа</a>
+            <a href="contact.html">Контакты</a>
+            <a href="faq.html">FAQ</a>
+        </nav>
+        <div class="language-selector">
+            <a href="#" class="lang-active">Қазақша</a>
+            <a href="#">Русский</a>
+            <button id="theme-toggle" class="btn btn-sm btn-outline-secondary ms-3">
+            🌙 Ночной режим
+            </button>
+        </div>
+</header>
+
+<main class="container my-5 statistics-page-content">
+    <h1 class="text-center fw-bold text-primary mb-5">🏆 Полная Статистика Freedom QJ League 2025</h1>
+
+    <div class="card shadow-sm mb-5">
+        <div class="card-body">
+            <h5 class="card-title text-center">Турнирная таблица</h5>
+            <table class="table table-striped table-hover league-table-full">
+                <thead>
+                    <tr>
+                        <th>№</th>
+                        <th>Команда</th>
+                        <th>И</th>
+                        <th>В</th>
+                        <th>Н</th>
+                        <th>П</th>
+                        <th>ГЗ-ГП</th>
+                        <th>РМ</th>
+                        <th>О</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td class="team-name"><img src="images/kairat-logo.png" alt="Логотип Кайрат" class="team-logo">Кайрат</td>
+                        <td>18</td>
+                        <td>22</td>
+                        <td>2</td>
+                        <td>0</td>
+                        <td>70-20</td>
+                        <td>+50</td>
+                        <td>69</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td class="team-name"><img src="images/shakhter-logo.png" alt="Логотип Шахтёр" class="team-logo">Шахтёр</td>
+                        <td>18</td>
+                        <td>10</td>
+                        <td>3</td>
+                        <td>5</td>
+                        <td>38-21</td>
+                        <td>+17</td>
+                        <td>33</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td class="team-name"><img src="images/zhas-kyran-logo.png" alt="Логотип Жас Кыран" class="team-logo">Жас Кыран</td>
+                        <td>18</td>
+                        <td>9</td>
+                        <td>6</td>
+                        <td>3</td>
+                        <td>40-28</td>
+                        <td>+12</td>
+                        <td>33</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td class="team-name"><img src="images/astana-logo.png" alt="Логотип Астана" class="team-logo">Астана</td>
+                        <td>18</td>
+                        <td>8</td>
+                        <td>6</td>
+                        <td>4</td>
+                        <td>35-19</td>
+                        <td>+16</td>
+                        <td>30</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td class="team-name"><img src="images/irtysh-logo.png" alt="Логотип Иртыш" class="team-logo">Иртыш</td>
+                        <td>18</td>
+                        <td>7</td>
+                        <td>8</td>
+                        <td>3</td>
+                        <td>30-23</td>
+                        <td>+7</td>
+                        <td>29</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td class="team-name"><img src="images/ordabasy-logo.png" alt="Логотип Ордабасы" class="team-logo">Ордабасы</td>
+                        <td>18</td>
+                        <td>6</td>
+                        <td>10</td>
+                        <td>2</td>
+                        <td>25-24</td>
+                        <td>+1</td>
+                        <td>28</td>
+                    </tr>
+                    </tbody>
+            </table>
+        </div>
+    </div>
+
+    <h2 class="text-center fw-bold text-secondary mb-4">🏅 Индивидуальные лидеры</h2>
+    
+    <div class="row g-4 individual-stats-container">
+        <div class="col-md-6">
+            <div class="card shadow-sm stats-block">
+                <div class="card-body">
+                    <h4 class="card-title text-center">Лучшие Бомбардиры</h4>
+                    <ul class="list-group list-group-flush top-scorers">
+                        <li class="list-group-item d-flex align-items-center justify-content-between">
+                            <div><img src="images/player-d.jpg" alt="Фото Даулета Орынбасара" class="player-photo"> Даулет Орынбасар (Кайрат)</div> **17 голов**
+                        </li>
+                        <li class="list-group-item d-flex align-items-center justify-content-between">
+                            <div><img src="images/kairat-logo.png" alt="Логотип Кайрат" class="player-team-logo"> Абылай Толеухан (Кайрат)</div> **15 голов**
+                        </li>
+                        <li class="list-group-item d-flex align-items-center justify-content-between">
+                            <div><img src="images/shakhter-logo.png" alt="Логотип Шахтер" class="player-team-logo"> Глеб Макридов (Шахтер)</div> **15 голов**
+                        </li>
+                        <li class="list-group-item d-flex align-items-center justify-content-between">
+                            <div><img src="images/astana-logo.png" alt="Логотип Астана" class="player-team-logo"> Ален Пак (Астана)</div> **11 голов**
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-6">
+            <div class="card shadow-sm stats-block">
+                <div class="card-body">
+                    <h4 class="card-title text-center">Лучшие Ассистенты</h4>
+                    <ul class="list-group list-group-flush top-assists">
+                        <li class="list-group-item d-flex align-items-center justify-content-between">
+                            <div><img src="images/astana-logo.png" alt="Логотип Астана" class="player-team-logo"> Даниял Назаров (Астана)</div> **12 ассистов**
+                        </li>
+                        <li class="list-group-item d-flex align-items-center justify-content-between">
+                            <div><img src="images/irtysh-logo.png" alt="Логотип Иртыш" class="player-team-logo"> Руслан Рахметов (Иртыш)</div> **10 ассистов**
+                        </li>
+                        <li class="list-group-item d-flex align-items-center justify-content-between">
+                            <div><img src="images/shakhter-logo.png" alt="Логотип Шахтер" class="player-team-logo"> Нуржан Асанов (Шахтер)</div> **8 ассистов**
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+<footer class="footer-section">
+    <div class="text-center container"> <p id="current-datetime" class="mb-1"></p> 
+        <p class="mb-1">Студенты: Zhumadulla Nurbolat, Azamat Oralkhan</p>
+        <p class="mb-0">© 2025 QJ League | Все права защищены</p>
+    </div>
+</footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="js/index_scripts.js"></script>
+    <script src="js/date_time.js"></script>
+    <script src="js/popup.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/jquery_script.js"></script>
+    </body>
+</html>
